@@ -1,0 +1,9 @@
+# Ignore data folders
+outputs/
+inputs/
+
+# Ignore Excel temp files
+~$*
+
+# Optional: ignore all generated Excel files
+*.xlsx
